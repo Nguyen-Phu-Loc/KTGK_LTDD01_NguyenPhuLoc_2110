@@ -1,19 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".MainActivity">
+    <EditText
+        android:id="@+id/edMaqUAY"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Mã Quay Cuối (FDTAgent cấp )"
+        android:inputType="text"
+        android:textStyle="bold"/>
+    <EditText
+        android:"@+id/editTenKhac"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android: layout_marginTop="8dp"
+        android:hint="Nập tên khách (2-40 ký tự )"
+        android:inputType="textPersoneName"/>
+    <EditText
+        android
+
 
     <TextView
-        android:layout_width="wrap_content"
+      android:id ="@+id/txtDangChon"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        android:layout_marginTop="10dp"
+        android:text =" chua chon don nao "
+        android:textSize="15sp"
+         android:textStyle="bold"
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvDon"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="8dp"
+            android:layout_weight="1"/>
+</LinearLayout >
 
-</androidx.constraintlayout.widget.ConstraintLayout>
