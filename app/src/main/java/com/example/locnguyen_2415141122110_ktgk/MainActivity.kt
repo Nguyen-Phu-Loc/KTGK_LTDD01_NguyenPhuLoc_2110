@@ -18,3 +18,6 @@ class MainActivity : AppCompatActivity() {
         }
     }
 }
+fun themDon_2110(){
+    editenkhach.error = null
+}
